@@ -1,0 +1,10 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
